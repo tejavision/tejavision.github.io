@@ -59,10 +59,10 @@ last one. Then change the words. It looks like this:
 **Do not forget the comma** at the end of the block, after the `}`. Every block
 except the last one needs it.
 
-For the picture: put a screenshot in the `assets` folder (same steps as editing a
-file, but use **Add file → Upload files**), then write `assets/yourfile.jpg`.
-Use a wide picture, about 1200 pixels across. Until the picture exists, that card
-shows an empty dark box.
+For the picture: upload a screenshot with **Add file → Upload files** (it lands in
+the same folder as this file), then write its file name, like `yourgame.jpg`. Use a
+wide picture, about 1200 pixels across. Until the picture exists, that card shows an
+empty dark box.
 
 ### 4. Remove a game
 
@@ -90,10 +90,10 @@ from that number automatically.
 
 ## What is in the folder
 
-    index.html    the design (do not edit for text changes)
-    content.js    everything you read on the page
-    assets/       the pictures
-    README.md     this file
+    index.html      the design (do not edit for text changes)
+    content.js      everything you read on the page
+    *.jpg           the pictures, in the same folder
+    README.md       this file
 
 ## Facts on the page
 
