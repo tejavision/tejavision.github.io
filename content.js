@@ -27,7 +27,7 @@ const SITE = {
       name: "Nightshift",
       tagline: "Side-view survival shooter",
       description: "You hold a street while zombies come at you from both sides. Twenty levels, nineteen enemy types, four boss fights, three weapons. One HTML file, and the same file is the Android build.",
-      image: "assets/nightshift.jpg",
+      image: "nightshift.jpg",
       tags: ["Browser", "Android", "Offline"],
       links: [
         { label: "Play", href: "https://tejavision.github.io/nightshift/", primary: true },
@@ -38,7 +38,7 @@ const SITE = {
       name: "Zonefall: Arena Legends",
       tagline: "Top-down survival shooter",
       description: "120 missions across 23 arenas, AI bots that hunt you, a closing zone and three weapons with their own magazines. Drawn entirely in code, about 640 KB, plays offline.",
-      image: "assets/zonefall.jpg",
+      image: "zonefall.jpg",
       tags: ["Browser", "Offline"],
       links: [
         { label: "Play", href: "https://tejavision.github.io/Zonefall_Arena21/", primary: true },
@@ -49,7 +49,7 @@ const SITE = {
       name: "Fruit Storm",
       tagline: "Fruit-slicing arcade",
       description: "A landscape arcade game built for a thumb. 24 levels, combos, prisms to collect, bombs you must not cut, and an endless mode when you want to chase a score.",
-      image: "assets/fruitstorm.jpg",
+      image: "fruitstorm.jpg",
       tags: ["Browser", "Mobile", "Offline"],
       links: [
         { label: "Play", href: "https://tejavision.github.io/fruit-storm/", primary: true },
@@ -60,7 +60,7 @@ const SITE = {
       name: "Ridge Rush",
       tagline: "2D hill racer",
       description: "Hold the right side to drive, the left side to brake and reverse. Coins, fuel, jumps and a crash if you get greedy. Original art and physics, one file, no libraries.",
-      image: "assets/ridgerush.jpg",
+      image: "ridgerush.jpg",
       tags: ["Browser", "Mobile", "Offline"],
       links: [
         { label: "Play", href: "https://tejavision.github.io/ridge-rush/", primary: true },
@@ -105,7 +105,7 @@ const SITE = {
     title: "The Age of Robotic Singularity",
     subtitle: "When Machines Begin to Think Beyond Humanity",
     description: "Eight short chapters on what actually changes when machine intelligence stops being a tool and starts setting its own direction. Written in plain language, free to read, no predictions it cannot support.",
-    image: "assets/cover.jpg",
+    image: "cover.jpg",
     meta: "Eight chapters · about 5,300 words · free",
     links: [
       { label: "Read the EPUB", href: "https://github.com/tejavision/the-age-of-robotic-singularity/raw/main/The-Age-of-Robotic-Singularity.epub", primary: true },
