@@ -13,6 +13,12 @@ vizag/
   README.md         this file
 ```
 
+## Install the app
+
+Android: download [VizagToday-1.0.apk](VizagToday-1.0.apk) (16.9 KB) and open it. Android will ask you to allow
+installing from the browser the first time. Package `com.divinestudio.vizagtoday`, version 1.0, minSdk 21,
+targetSdk 34. The app is a WebView around this screen, so it always shows the current published page and data.
+
 ## What the page does with the data
 
 - Shows the events whose day is `list_date`, pins numbered to match the list, and the search box filters
