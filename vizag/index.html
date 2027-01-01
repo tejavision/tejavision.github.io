@@ -86,6 +86,16 @@
   .note{margin-top:5px;font-size:12.5px;color:var(--dim)}
   .skel{height:64px;border-radius:14px;background:#0b1523;border:1px solid var(--line);opacity:.6}
   .footnote{margin:14px 2px 0;color:var(--dimmer);font-size:11.5px;line-height:1.5}
+  .actions{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:5px;border:1px solid #24405c;background:#102033;
+    color:#cfe9f7;border-radius:10px;padding:6px 11px;font-size:12.5px;font-weight:550;text-decoration:none}
+  .btn:active{background:#16283d}
+  .btn.call{border-color:#2a4a35;background:#0f2218;color:#bdf0cf}
+  .locbtn{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:#0c1522;
+    color:var(--ink);border-radius:999px;padding:3px 10px;font-size:11.5px;font-family:inherit}
+  .locbtn.on{border-color:#1d6f7d;color:#a5f3fc}
+  .me-dot{width:16px;height:16px;border-radius:50%;background:#1d9bf0;border:3px solid #fff;
+    box-shadow:0 0 0 2px #1d9bf055,0 2px 6px #0006}
 </style>
 </head>
 <body>
@@ -97,6 +107,7 @@
   <div class="sub">
     <span id="daylabel">Loading…</span>
     <span class="pill" id="upill"><i class="dot"></i><span id="utext">checking the list</span></span>
+    <button class="locbtn" id="locbtn" type="button">◎ Near me</button>
   </div>
   <div class="search">
     <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"
@@ -223,6 +234,72 @@ function fitTo(events){
 }
 function resetView(){ map.setView(CITY_CENTER, CITY_ZOOM); }
 
+/* ---------- directions, distance, position ---------- */
+var userPos = null, meMarker = null;
+
+function mapsUrl(ev){
+  var dest = (typeof ev.lat === 'number')
+    ? ev.lat + ',' + ev.lng
+    : encodeURIComponent([ev.venue, ev.area, 'Visakhapatnam'].filter(Boolean).join(', '));
+  return 'https://www.google.com/maps/dir/?api=1&destination=' + dest + '&travelmode=driving';
+}
+
+function kmBetween(aLat, aLng, bLat, bLng){
+  var R = 6371, dLat = (bLat-aLat)*Math.PI/180, dLng = (bLng-aLng)*Math.PI/180;
+  var s = Math.sin(dLat/2)*Math.sin(dLat/2) +
+          Math.cos(aLat*Math.PI/180)*Math.cos(bLat*Math.PI/180)*Math.sin(dLng/2)*Math.sin(dLng/2);
+  return 2*R*Math.asin(Math.min(1, Math.sqrt(s)));
+}
+function distanceText(ev){
+  if (!userPos) return '';
+  var km = kmBetween(userPos.lat, userPos.lng, ev.lat, ev.lng);
+  return km < 1 ? Math.round(km*1000) + ' m away' : km.toFixed(1) + ' km away';
+}
+
+function showMe(){
+  if (!userPos) return;
+  if (meMarker) map.removeLayer(meMarker);
+  meMarker = L.marker([userPos.lat, userPos.lng], {
+    icon: L.divIcon({className: 'pin', html: '<div class="me-dot"></div>', iconSize: [16,16], iconAnchor: [8,8]}),
+    interactive: false, keyboard: false
+  }).addTo(map);
+}
+
+function locate(recentreOnly){
+  var btn = document.getElementById('locbtn');
+  if (!navigator.geolocation){
+    locationFailed('This device does not report a position to the app.');
+    return;
+  }
+  if (userPos && recentreOnly){
+    map.setView([userPos.lat, userPos.lng], 14);
+    return;
+  }
+  btn.textContent = '◎ Locating…';
+  navigator.geolocation.getCurrentPosition(function(pos){
+    userPos = {lat: pos.coords.latitude, lng: pos.coords.longitude};
+    btn.textContent = '◎ Recentre';
+    btn.classList.add('on');
+    showMe();
+    map.setView([userPos.lat, userPos.lng], 14);
+    applyFilter(false);
+  }, function(err){
+    locationFailed(err && err.code === 1
+      ? 'Location permission was declined.'
+      : 'The position could not be read right now.');
+  }, {enableHighAccuracy: true, timeout: 12000, maximumAge: 60000});
+}
+
+function locationFailed(reason){
+  var btn = document.getElementById('locbtn');
+  btn.textContent = '◎ Near me';
+  btn.classList.remove('on');
+  var box = document.getElementById('notices');
+  var el = document.createElement('div');
+  el.innerHTML = notice('warn', 'Location is off', esc(reason) + ' The list stays in published order and directions still work from every entry.');
+  box.insertBefore(el.firstChild, box.firstChild);
+}
+
 /* ---------- list ---------- */
 function timeText(ev){
   if (ev.all_day) return 'All day';
@@ -244,18 +321,29 @@ function renderList(events){
         esc(ev.source_name || 'source') + ' &nearr;</a></div>'
       : '';
     var note = ev.note ? '<div class="note">' + esc(ev.note) + '</div>' : '';
+    var dist = '';
+    if (userPos && typeof ev.lat === 'number'){
+      dist = '<span class="sep">·</span>' + esc(distanceText(ev));
+    }
+    var actions = '<div class="actions">' +
+      '<a class="btn" href="' + esc(mapsUrl(ev)) + '" target="_blank" rel="noopener" data-act="1">Directions</a>' +
+      (ev.phone ? '<a class="btn call" href="tel:' + esc(String(ev.phone).replace(/[^+0-9]/g, '')) + '" data-act="1">Call</a>' : '') +
+      '</div>';
     return '<div class="card cat-' + esc(ev.category || 'event') + '" data-i="' + i + '" role="button" tabindex="0">' +
              '<div class="num">' + (i+1) + '</div>' +
              '<div class="body">' +
                '<div class="title">' + esc(ev.title) + '</div>' +
-               '<div class="meta">' + meta.join('<span class="sep">·</span>') + '</div>' +
+               '<div class="meta">' + meta.join('<span class="sep">·</span>') + dist + '</div>' +
                '<div class="tags">' + tags + '</div>' +
-               note + src +
+               note + src + actions +
              '</div>' +
            '</div>';
   }).join('');
   Array.prototype.forEach.call(list.querySelectorAll('.card'), function(el){
     var i = +el.getAttribute('data-i');
+    Array.prototype.forEach.call(el.querySelectorAll('[data-act]'), function(a){
+      a.addEventListener('click', function(e){ e.stopPropagation(); });
+    });
     el.addEventListener('click', function(){ select(i, true); });
     el.addEventListener('keydown', function(e){
       if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); select(i, true); }
@@ -314,6 +402,13 @@ function applyFilter(refit){
     var hay = searchable(ev);
     return tokens.every(function(t){ return hay.indexOf(t) !== -1; });
   });
+  if (userPos){
+    visible.sort(function(a, b){
+      var da = (typeof a.lat === 'number') ? kmBetween(userPos.lat, userPos.lng, a.lat, a.lng) : 1e9;
+      var db = (typeof b.lat === 'number') ? kmBetween(userPos.lat, userPos.lng, b.lat, b.lng) : 1e9;
+      return da - db;
+    });
+  }
   selected = null;
 
   var box = document.getElementById('notices');
@@ -437,6 +532,7 @@ input.addEventListener('keydown', function(e){
   }
 });
 clearBtn.addEventListener('click', clearSearch);
+document.getElementById('locbtn').addEventListener('click', function(){ locate(!!userPos); });
 
 load();
 </script>
