@@ -57,8 +57,8 @@
   .banner{pointer-events:none;margin-top:6px;background:#2a1010ee;border:1px solid #5a1f1f;
     color:#fecaca;border-radius:10px;padding:7px 10px;font-size:12px;display:none;max-width:520px}
   .banner.show{display:block}
-  .card{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));
-    background:#0b1523f2;border:1px solid #1e3049;border-radius:14px;padding:11px 13px;
+  .card{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:5;
+    background:#0b1523;border:1px solid #1e3049;border-radius:14px;padding:11px 13px;
     pointer-events:auto;display:none;backdrop-filter:blur(8px);max-width:460px}
   .card.show{display:block}
   .card h2{margin:0 0 3px;font-size:15px;font-weight:650}
@@ -255,10 +255,19 @@ function banner(){
   if (quakeFail >= 2) down.push('earthquake feed');
   if (issFail >= 2) down.push('space station feed');
   if (down.length === 2){
-    b.textContent = 'Both data feeds are unreachable from this page right now, so nothing on the map is updating. What you see is the last data that arrived.';
+    if (!quakeOkAt && !issOkAt){
+      b.textContent = 'Neither data feed is reachable from this page, so there is nothing live to show yet. The map, the coastlines and the day/night line still work.';
+    } else if (!quakeOkAt || !issOkAt){
+      b.textContent = 'Both data feeds are unreachable right now, so nothing on this map is updating. What you see is the last data that arrived.';
+    } else {
+      b.textContent = 'Both data feeds are unreachable from this page right now, so nothing on the map is updating. What you see is the last data that arrived.';
+    }
     b.classList.add('show');
   } else if (down.length === 1){
-    b.textContent = 'The ' + down[0] + ' is unreachable from this page right now. That layer is frozen at its last good data and the chip says how old it is.';
+    var loaded = down[0] === 'earthquake feed' ? quakeOkAt : issOkAt;
+    b.textContent = loaded
+      ? 'The ' + down[0] + ' is unreachable from this page right now. That layer is frozen at its last good data, and its chip says how old that is.'
+      : 'The ' + down[0] + ' is unreachable from this page right now, so that layer has nothing to show.';
     b.classList.add('show');
   } else {
     b.classList.remove('show');
