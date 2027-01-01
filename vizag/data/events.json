@@ -1,11 +1,23 @@
 {
   "city": "Visakhapatnam",
   "list_date": "2027-01-02",
-  "updated_at": "2027-01-01T22:55:00+05:30",
-  "notes": "Visakha Utsav 2027 runs 1 to 3 January. Where the organisers published a clock time it is shown; where they did not, the entry says so. No entry charge or booking route has been announced for the festival, so treat it as an open public event.",
+  "updated_at": "2027-01-01T22:52:45+05:30",
+  "notes": "Visakha Utsav 2027 runs 1 to 3 January, with most of day two on the Beach Road stretch. The festival programme gives the running order rather than clock times; where a time is shown here it comes from the source named on that item. No entry charge has been announced for the festival.",
   "map": {
-    "center": [17.706, 83.30],
-    "bounds": [[17.54, 83.09], [17.93, 83.47]],
+    "center": [
+      17.706,
+      83.3
+    ],
+    "bounds": [
+      [
+        17.54,
+        83.09
+      ],
+      [
+        17.93,
+        83.47
+      ]
+    ],
     "zoom": 12
   },
   "events": [
@@ -18,28 +30,48 @@
       "end": "",
       "all_day": false,
       "category": "event",
-      "tags": ["visakha utsav", "concert", "music", "dj", "jonita gandhi", "jabardasth aadi", "fashion show", "dance"],
+      "tags": [
+        "visakha utsav",
+        "concert",
+        "music",
+        "dj",
+        "jonita gandhi",
+        "jabardasth aadi",
+        "dance",
+        "illuminati"
+      ],
+      "price": "",
       "lat": 17.7114,
-      "lng": 83.3180,
-      "source_name": "The Times of India, 1 Jan 2027",
-      "source_url": "https://timesofindia.indiatimes.com/city/vijayawada/vizag-to-host-visakha-utsav-2027-with-cultural-festivals-sports-from-today/articleshow/137209165.cms",
-      "note": "Jabardasth Aadi's team and the Andhra Handloom Fashion Show come earlier in the evening; the programme gives the running order, not the clock times, apart from the 8 pm concert."
+      "lng": 83.318,
+      "source_name": "The Hindu, 1 Jan 2027",
+      "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/three-day-visakha-utsav-to-kickstart-today/article71876712.ece",
+      "note": "Day two's evening runs Illuminati dance, a comedy set by Jabardasth Aadi's team and an Andhra handloom fashion show before Jonita Gandhi at 8 pm, then a DJ set. The 8 pm concert is the only published clock time."
     },
     {
       "id": "vu27-sports-carnival",
       "title": "Sports carnival and entertainment rides",
       "venue": "RK Beach",
       "area": "Beach Road",
-      "start": "",
+      "start": "11:00",
       "end": "",
-      "all_day": true,
+      "all_day": false,
       "category": "event",
-      "tags": ["visakha utsav", "beach cricket", "volleyball", "kabaddi", "throwball", "sports", "rides", "kids"],
+      "tags": [
+        "visakha utsav",
+        "beach cricket",
+        "volleyball",
+        "kabaddi",
+        "throwball",
+        "sports",
+        "rides",
+        "kids"
+      ],
+      "price": "",
       "lat": 17.7108,
-      "lng": 83.3160,
+      "lng": 83.316,
       "source_name": "Vizag Updates, 24 Dec 2026",
       "source_url": "https://vizagupdates.com/news/visakha-utsav-2027-the-three-day-programme-venue-by-venue",
-      "note": "Beach cricket, volleyball, kabaddi and throwball through the morning and afternoon, with rides alongside."
+      "note": "Beach cricket, volleyball, kabaddi and throwball through the morning and afternoon, with rides alongside. The 11 am start is Vizag TV Updates' reading of the day's schedule; the organisers have published no times."
     },
     {
       "id": "vu27-vizag-got-talent",
@@ -50,12 +82,21 @@
       "end": "",
       "all_day": false,
       "category": "event",
-      "tags": ["visakha utsav", "talent", "competition", "students", "music", "dance", "singing"],
+      "tags": [
+        "visakha utsav",
+        "talent",
+        "competition",
+        "students",
+        "music",
+        "dance",
+        "singing"
+      ],
+      "price": "",
       "lat": 17.7063,
       "lng": 83.3117,
       "source_name": "Vizag Updates, 24 Dec 2026",
       "source_url": "https://vizagupdates.com/news/visakha-utsav-2027-the-three-day-programme-venue-by-venue",
-      "note": "The organisers have not published a start time for the rounds."
+      "note": "Runs across the three days with the finals on 3 January. The organisers have not published a start time."
     },
     {
       "id": "vu27-flower-show",
@@ -66,12 +107,22 @@
       "end": "21:00",
       "all_day": false,
       "category": "event",
-      "tags": ["visakha utsav", "flowers", "exhibition", "family", "garden", "orchids", "roses"],
+      "tags": [
+        "visakha utsav",
+        "flowers",
+        "exhibition",
+        "family",
+        "garden",
+        "orchids",
+        "roses",
+        "fountain"
+      ],
+      "price": "Free",
       "lat": 17.7216,
       "lng": 83.3056,
       "source_name": "The New Indian Express, 31 Dec 2026",
       "source_url": "https://www.newindianexpress.com/cities/vizag/2026/Dec/31/floral-display-to-capture-visakhapatnams-heritage-growth",
-      "note": "Runs 1 to 3 January. Floral models of the Simhachalam temple, a submarine, a lighthouse and Bay Tech City."
+      "note": "Free entry, 11 am to 9 pm on 1, 2 and 3 January. Floral models of the Simhachalam temple, a submarine, a lighthouse and Bay Tech City, plus a musical fountain and classical dance by the Annamayya Seva Trust each day."
     },
     {
       "id": "vu27-water-sports",
@@ -82,7 +133,14 @@
       "end": "18:00",
       "all_day": false,
       "category": "sport",
-      "tags": ["visakha utsav", "water sports", "adventure", "beach", "sea"],
+      "tags": [
+        "visakha utsav",
+        "water sports",
+        "adventure",
+        "beach",
+        "sea"
+      ],
+      "price": "",
       "lat": 17.7817,
       "lng": 83.3852,
       "source_name": "The Times of India, 1 Jan 2027",
@@ -98,9 +156,16 @@
       "end": "18:00",
       "all_day": false,
       "category": "event",
-      "tags": ["visakha utsav", "kite", "family", "beach", "kids"],
+      "tags": [
+        "visakha utsav",
+        "kite",
+        "family",
+        "beach",
+        "kids"
+      ],
+      "price": "",
       "lat": 17.7821,
-      "lng": 83.3860,
+      "lng": 83.386,
       "source_name": "The Times of India, 1 Jan 2027",
       "source_url": "https://timesofindia.indiatimes.com/city/vijayawada/vizag-to-host-visakha-utsav-2027-with-cultural-festivals-sports-from-today/articleshow/137209165.cms",
       "note": "Every day of the festival."
@@ -114,12 +179,19 @@
       "end": "",
       "all_day": false,
       "category": "event",
-      "tags": ["visakha utsav", "balloon", "adventure", "rides", "family"],
+      "tags": [
+        "visakha utsav",
+        "balloon",
+        "adventure",
+        "rides",
+        "family"
+      ],
+      "price": "",
       "lat": 17.7285,
       "lng": 83.3234,
       "source_name": "The Times of India, 1 Jan 2027",
       "source_url": "https://timesofindia.indiatimes.com/city/vijayawada/vizag-to-host-visakha-utsav-2027-with-cultural-festivals-sports-from-today/articleshow/137209165.cms",
-      "note": "The organisers have not published timings."
+      "note": "Listed for all three days. The organisers have not published timings or a fare."
     },
     {
       "id": "vu27-sagara-harathi",
@@ -130,12 +202,21 @@
       "end": "",
       "all_day": false,
       "category": "culture",
-      "tags": ["visakha utsav", "harathi", "temple", "prasadam", "spiritual", "simhachalam", "vedic"],
+      "tags": [
+        "visakha utsav",
+        "harathi",
+        "temple",
+        "prasadam",
+        "spiritual",
+        "simhachalam",
+        "vedic"
+      ],
+      "price": "Free",
       "lat": 17.7128,
       "lng": 83.3196,
       "source_name": "The Hindu, 27 Dec 2026",
       "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/maha-sagara-harathi-at-rk-beach-from-january-1/article71862381.ece",
-      "note": "Prasadam (pulihora, bellam pongali, kadambam) from 4 pm daily on 1, 2 and 3 January. The harathi's own time has not been published."
+      "note": "Prasadam (pulihora, bellam pongali, kadambam) from 4 pm on 1, 2 and 3 January. The harathi's own time has not been published; the temple replicas along the coast stay open for viewing through the festival."
     },
     {
       "id": "vu27-food-crafts-market",
@@ -146,12 +227,22 @@
       "end": "",
       "all_day": true,
       "category": "food",
-      "tags": ["visakha utsav", "food", "street food", "crafts", "shopping", "market", "snacks"],
+      "tags": [
+        "visakha utsav",
+        "food",
+        "street food",
+        "crafts",
+        "shopping",
+        "market",
+        "snacks",
+        "coastal karam bazaar"
+      ],
+      "price": "",
       "lat": 17.7136,
-      "lng": 83.3210,
+      "lng": 83.321,
       "source_name": "The Times of India, 1 Jan 2027",
       "source_url": "https://timesofindia.indiatimes.com/city/vijayawada/vizag-to-host-visakha-utsav-2027-with-cultural-festivals-sports-from-today/articleshow/137209165.cms",
-      "note": "Stalls along Beach Road through the festival."
+      "note": "The festival street of food and craft stalls, with exhibition rides alongside, through the three days. No stall timings have been published."
     },
     {
       "id": "vu27-bheemili-carnival",
@@ -162,12 +253,214 @@
       "end": "",
       "all_day": true,
       "category": "event",
-      "tags": ["visakha utsav", "carnival", "beach", "family", "rides"],
+      "tags": [
+        "visakha utsav",
+        "carnival",
+        "beach",
+        "family",
+        "rides"
+      ],
+      "price": "",
       "lat": 17.8885,
       "lng": 83.4455,
       "source_name": "The Times of India, 1 Jan 2027",
       "source_url": "https://timesofindia.indiatimes.com/city/vijayawada/vizag-to-host-visakha-utsav-2027-with-cultural-festivals-sports-from-today/articleshow/137209165.cms",
       "note": "Timings not published."
+    },
+    {
+      "id": "shilparamam-crafts-fair-open",
+      "title": "All-India Handloom and Handicrafts Fair opens",
+      "venue": "Shilparamam, Madhurawada",
+      "area": "Madhurawada",
+      "start": "",
+      "end": "",
+      "all_day": false,
+      "category": "event",
+      "tags": [
+        "handloom",
+        "handicrafts",
+        "fair",
+        "shopping",
+        "artisans",
+        "weavers",
+        "crafts",
+        "exhibition"
+      ],
+      "price": "",
+      "lat": 17.8067,
+      "lng": 83.3522,
+      "source_name": "The Hindu, 30 Dec 2026",
+      "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-to-host-all-india-handloom-and-handicrafts-fair-from-january-2/article71872121.ece",
+      "note": "Opens on 2 January and runs to 16 January, with about 100 weaver and artisan stalls. Bheemunipatnam MLA Ganta Srinivasa Rao inaugurates at 4 pm; one trade listing says the stalls open at 11 am, so expect the grounds to be live through the day."
+    },
+    {
+      "id": "simhachalam-swathi-homam",
+      "title": "Swathi Homam and Chandanamala Viramana at Simhachalam",
+      "venue": "Sri Varaha Lakshmi Narasimha Swamy temple, Simhachalam",
+      "area": "Simhachalam",
+      "start": "",
+      "end": "",
+      "all_day": false,
+      "category": "culture",
+      "tags": [
+        "temple",
+        "homam",
+        "swathi",
+        "simhachalam",
+        "spiritual",
+        "vedic",
+        "deeksha"
+      ],
+      "price": "",
+      "lat": 17.7663,
+      "lng": 83.2505,
+      "source_name": "Mee24News (Telugu), 24 Dec 2026",
+      "source_url": "https://mee24news.com/news/Andhra-Pradesh/Visakhapatnam/Visakhapatnam-North/6b2cc166a06e607c1438cf54",
+      "note": "The special homam is held on the deity's birth star Swathi, with the Chandanamala Viramana for Narasimha deeksha devotees on the same day. The temple asks devotees to take tickets in advance at tms.ap.gov.in, on the Manamitra WhatsApp number 9552300009, or at the counter beside the hilltop PRO office. No time published."
+    },
+    {
+      "id": "kanaka-margasira-2027",
+      "title": "Margasira Masotsavam at Sri Kanaka Mahalakshmi temple",
+      "venue": "Sri Kanaka Mahalakshmi temple, Burujupeta",
+      "area": "Burujupeta",
+      "start": "",
+      "end": "",
+      "all_day": false,
+      "category": "culture",
+      "tags": [
+        "temple",
+        "margasira",
+        "masotsavam",
+        "darshan",
+        "spiritual",
+        "old city"
+      ],
+      "price": "",
+      "lat": 17.6997,
+      "lng": 83.2969,
+      "source_name": "The Hindu, 1 Dec 2026",
+      "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/kanaka-mahalakshmi-temple-readies-for-margasira-masotsavam-rush/article71765870.ece",
+      "note": "The month-long festival runs from 9 December to 7 January, so 2 January is an ordinary darshan day between the big Thursday crowds. Online darshan tickets are being sold for the first time this year."
+    },
+    {
+      "id": "rozgar-mela-2027-01-02",
+      "title": "Rozgar Mela — appointment letters and job incentives",
+      "venue": "VMRDA Children's Arena, Siripuram",
+      "area": "Siripuram",
+      "start": "",
+      "end": "",
+      "all_day": false,
+      "category": "event",
+      "tags": [
+        "jobs",
+        "rozgar mela",
+        "employment",
+        "recruitment",
+        "youth"
+      ],
+      "price": "Free",
+      "lat": 17.7208,
+      "lng": 83.3172,
+      "source_name": "The Hindu, 1 Jan 2027",
+      "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-region-to-get-675-crore-in-job-incentives-at-rozgar-mela-on-january-2/article71877005.ece",
+      "note": "The 21st Rozgar Mela runs nationally the same day; in this region the second venue is Brandix Apparel India at Atchutapuram. About 9,000 first-time employees and 183 employers in the region are covered, and the Prime Minister distributes appointment letters and addresses participants virtually. Time not published. The pin is Siripuram, the arena's neighbourhood; the venue itself is not in the map data."
+    },
+    {
+      "id": "jadugar-sikandar-magic-2027",
+      "title": "Jadugar Sikandar's grand magic show",
+      "venue": "Dr. B.R. Ambedkar Bhavan",
+      "area": "Dwaraka Nagar",
+      "start": "",
+      "end": "",
+      "all_day": false,
+      "category": "event",
+      "tags": [
+        "magic",
+        "show",
+        "illusion",
+        "family",
+        "kids",
+        "ticketed"
+      ],
+      "price": "₹200 onwards",
+      "lat": 17.7299,
+      "lng": 83.3125,
+      "source_name": "BookMyShow listing, checked 1 Jan 2027",
+      "source_url": "https://in.bookmyshow.com/events/jadugar-sikandar-live-magic-show/ET00361992",
+      "note": "A 1 hour 50 minute illusion show for all ages, in English, Hindi and Telugu. BookMyShow lists 2 and 3 January; District lists a longer 1 to 10 January run at ₹350 onwards, so check the date and price on the ticket. Show time not published on the listing."
+    },
+    {
+      "id": "vu27-fine-dining-zone",
+      "title": "Fine Dining Experience Zone — four restaurants in one tent",
+      "venue": "Visakha Utsav festival zone, Beach Road",
+      "area": "Beach Road",
+      "start": "12:00",
+      "end": "",
+      "all_day": false,
+      "category": "food",
+      "tags": [
+        "visakha utsav",
+        "fine dining",
+        "restaurants",
+        "pan asian",
+        "seafood",
+        "andhra",
+        "coffee",
+        "ticketed"
+      ],
+      "price": "₹250 onwards",
+      "lat": 17.7127,
+      "lng": 83.321,
+      "source_name": "District listing, checked 1 Jan 2027",
+      "source_url": "https://www.district.in/events/fine-dining-experience-zone-visakha-utsav-2027-jan1-2027-buy-tickets",
+      "note": "Shoyu (pan-Asian), Karafa (coffee and Continental), The Crab Shack by Radisson (seafood) and The Spicy Venue (Andhra and Hyderabadi) serve in one zone for the three festival days. Tickets from 12 pm, ₹250 onwards, all ages. District gives the venue only as a plus code that lands on Beach Road near RK Beach."
+    },
+    {
+      "id": "madhavadhara-trek-2027",
+      "title": "Madhavadhara trek to Madhav Swami temple",
+      "venue": "Madhavadhara",
+      "area": "Madhavadhara",
+      "start": "",
+      "end": "",
+      "all_day": false,
+      "category": "event",
+      "tags": [
+        "trek",
+        "meetup",
+        "community",
+        "hiking",
+        "temple"
+      ],
+      "price": "",
+      "lat": 17.7475,
+      "lng": 83.2593,
+      "source_name": "openCT listing, checked 1 Jan 2027",
+      "source_url": "https://openct.co/gatherings/visakhapatnam",
+      "note": "A community trek listed for 2 January, meeting at Madhavadhara for the Madhav Swami temple path. No start time or meeting point published beyond the locality, and the pin is the locality."
+    },
+    {
+      "id": "vmrda-early-opening-2027",
+      "title": "Kailasagiri, the parks and the Vizag museums open at 7.30 am",
+      "venue": "Kailasagiri",
+      "area": "Kailasagiri",
+      "start": "07:30",
+      "end": "",
+      "all_day": false,
+      "category": "event",
+      "tags": [
+        "kailasagiri",
+        "museum",
+        "submarine",
+        "park",
+        "tourist",
+        "timings"
+      ],
+      "price": "",
+      "lat": 17.7493,
+      "lng": 83.3418,
+      "source_name": "Hyderabad Mail, 29 Dec 2026",
+      "source_url": "https://hyderabadmail.com/kailasagiri-timings-vmrda-vizag-tourist-spots-7-30-am/",
+      "note": "VMRDA moved the opening time to 7.30 am for the holiday rush at Kailasagiri, Thotlakonda, Central Park, VUDA Park, Tenneti Park and the TU-142, UH-3H, INS Kursura and Sea Harrier museums. No end date has been given; closing times and entry fees are unchanged."
     }
   ]
 }
