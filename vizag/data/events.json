@@ -1,8 +1,8 @@
 {
   "city": "Visakhapatnam",
   "list_date": "2027-01-02",
-  "updated_at": "2027-01-01T22:52:45+05:30",
-  "notes": "Visakha Utsav 2027 runs 1 to 3 January, with most of day two on the Beach Road stretch. The festival programme gives the running order rather than clock times; where a time is shown here it comes from the source named on that item. No entry charge has been announced for the festival.",
+  "updated_at": "2027-01-02T07:03:44+05:30",
+  "notes": "Visakha Utsav day two runs on the Beach Road stretch, with 50 extra APSRTC buses to RK Beach, Park B and VMRDA Park today. The Met office has flagged a foggy morning and light to moderate showers for coastal Andhra over the next two or three days; nothing on the festival programme has been cancelled in the sources checked this morning.",
   "map": {
     "center": [
       17.706,
@@ -103,7 +103,7 @@
       "title": "Flower show — about 90 varieties, floral models of the city",
       "venue": "Central Park, Dwaraka Nagar",
       "area": "Dwaraka Nagar",
-      "start": "11:00",
+      "start": "08:30",
       "end": "21:00",
       "all_day": false,
       "category": "event",
@@ -120,9 +120,9 @@
       "price": "Free",
       "lat": 17.7216,
       "lng": 83.3056,
-      "source_name": "The New Indian Express, 31 Dec 2026",
-      "source_url": "https://www.newindianexpress.com/cities/vizag/2026/Dec/31/floral-display-to-capture-visakhapatnams-heritage-growth",
-      "note": "Free entry, 11 am to 9 pm on 1, 2 and 3 January. Floral models of the Simhachalam temple, a submarine, a lighthouse and Bay Tech City, plus a musical fountain and classical dance by the Annamayya Seva Trust each day."
+      "source_name": "The Hans India, 2 Jan 2027",
+      "source_url": "https://assets.thehansindia.com/news/cities/visakhapatnam/utsav-blooms-with-5-lakh-flowers-1158503",
+      "note": "Entry from 8.30 am on Saturday and Sunday (11 am to 9 pm otherwise), free. About 5 lakh flowers of 86 varieties, with floral models of the Simhachalam temple, a submarine, a lighthouse and Bay Tech City, plus a musical fountain and daily classical dance by the Annamayya Seva Trust."
     },
     {
       "id": "vu27-water-sports",
